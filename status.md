@@ -2,7 +2,7 @@
 
 *This is the most time-sensitive file in the vault. Update it whenever the situation shifts. The Friday retro checks it is still true.*
 
-Last updated: 27 November 2026 (Friday retro)
+Last updated: 4 December 2026 (Friday retro)
 
 ---
 
@@ -27,6 +27,7 @@ A digital consultancy with sport as the niche and room to work beyond it. Three 
 - Niche decided Friday 11 December 2026, from four sports-led candidates: clubs and federations; ad-funded sports publishers; heads of content caught between a board pushing AI and a team resisting it; sports tech. Agencies and golf are out.
 - Until then: problem conversations (10 held by 9 December), cold outreach paused until 14 December, content capped at 4 hours a week.
 - January is sales month: 10 calls held by 15 January, 3 priced proposals by 22 January, first new contract signed by 29 January.
+- Progress at 4 December: 3 problem conversations held (2 more booked that afternoon); the Glasgow revisions-desk prototype is paused (2 December) because the publisher is testing revisions with its own agent.
 - Shared record: the Head of Sales working page in Notion.
 
 Release 1 (AI enablement for sports content teams, with the Tally quiz) launched 5 November 2026.
@@ -53,7 +54,7 @@ T20 franchise cricket media startup, back off hold as of late October 2026. Sulm
 
 - **Won:** Backpage Press, paid consultancy, Glasgow, delivered 10 November 2026. First paid engagement; invoiced 15 November and paid.
 - **Delivered free:** Sports Creative Network workshop, 17 November (strong room). SCN doesn't pay for workshops; recommendations asked 23 November, no response yet.
-- **In conversation:** 38-0 (advisory format, awaiting their proposal); ScorePlay.
+- **In conversation:** 38-0 (advisory format; the email to Rob is mine to write, parked until after the niche decision on 11 December); ScorePlay.
 - **Closed:** Harrow RFC (declined); Southampton workshop (4 November) did not happen; Lucy (not pursuing); Iliffe Media (declined).
 - The Pipeline is the live record.
 
