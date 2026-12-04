@@ -54,7 +54,8 @@ T20 franchise cricket media startup, back off hold as of late October 2026. Sulm
 
 - **Won:** Backpage Press, paid consultancy, Glasgow, delivered 10 November 2026. First paid engagement; invoiced 15 November and paid.
 - **Delivered free:** Sports Creative Network workshop, 17 November (strong room). SCN doesn't pay for workshops; recommendations asked 23 November, no response yet.
-- **In conversation:** 38-0 (advisory format; the email to Rob is mine to write, parked until after the niche decision on 11 December); ScorePlay.
+- **Cooling:** 38-0 (advisory format). Emailed and followed up; no reply, so it rests with them. Not expecting anything; the only way back in is a real pitch with a price.
+- **In conversation:** ScorePlay.
 - **Closed:** Harrow RFC (declined); Southampton workshop (4 November) did not happen; Lucy (not pursuing); Iliffe Media (declined).
 - The Pipeline is the live record.
 
