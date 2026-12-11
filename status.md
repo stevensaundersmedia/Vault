@@ -2,7 +2,7 @@
 
 *This is the most time-sensitive file in the vault. Update it whenever the situation shifts. The Friday retro checks it is still true.*
 
-Last updated: 4 December 2026 (Friday retro)
+Last updated: 11 December 2026 (Friday retro)
 
 ---
 
@@ -27,7 +27,9 @@ A digital consultancy with sport as the niche and room to work beyond it. Three 
 - Niche decided Friday 11 December 2026, from four sports-led candidates: clubs and federations; ad-funded sports publishers; heads of content caught between a board pushing AI and a team resisting it; sports tech. Agencies and golf are out.
 - Until then: problem conversations (10 held by 9 December), cold outreach paused until 14 December, content capped at 4 hours a week.
 - January is sales month: 10 calls held by 15 January, 3 priced proposals by 22 January, first new contract signed by 29 January.
-- Progress at 4 December: 3 problem conversations held (2 more booked that afternoon); the Glasgow revisions-desk prototype is paused (2 December) because the publisher is testing revisions with its own agent.
+- Progress at 11 December: 7 problem conversations held (target 10, cut to 8–9 on 7 December); none gave a £ value or all three numbers. Final niche scores (10 December): ad-funded publishers 24, heads of content in the middle 22, clubs and federations 20, sports tech 15 (max 35); no niche scores above 3 on Money. Decision memo drafted with three options; decision at 13:30 on 11 December.
+- The Glasgow revisions-desk prototype is paused (2 December) because the publisher is testing revisions with its own agent.
+- From 14 December: outreach restarts, max 10 niche messages a week, each asking for a January call (5 booked by 22 December, 10 by 31 December).
 - Shared record: the Head of Sales working page in Notion.
 
 Release 1 (AI enablement for sports content teams, with the Tally quiz) launched 5 November 2026.
@@ -46,7 +48,7 @@ T20 franchise cricket media startup, back off hold as of late October 2026. Sulm
 
 ### Board advisory
 - **Hire Your Tradesmen** (MoorConsultations): contract back with them after the solicitor's amendments; on hold until 1 January 2027.
-- **Spott.me** (Seb White): agreement signed and counter-signed. Trial target: 10 introduction conversations by 31 December, 3–4 moving on to Seb; contract review 17 December.
+- **Spott.me** (Seb White): agreement signed and counter-signed. Trial target: 10 introduction conversations by 31 December, 3–4 moving on to Seb; contract review 17 December. Count at 11 December: 0 held.
 
 ---
 
@@ -56,6 +58,7 @@ T20 franchise cricket media startup, back off hold as of late October 2026. Sulm
 - **Delivered free:** Sports Creative Network workshop, 17 November (strong room). SCN doesn't pay for workshops; recommendations asked 23 November, no response yet.
 - **Cooling:** 38-0 (advisory format). Emailed and followed up; no reply, so it rests with them. Not expecting anything; the only way back in is a real pitch with a price.
 - **In conversation:** ScorePlay.
+- **Pipeline (11 December):** 119 live, down from 170 after a clean-out of stale Awaiting rows; 1 Closed — Won.
 - **Closed:** Harrow RFC (declined); Southampton workshop (4 November) did not happen; Lucy (not pursuing); Iliffe Media (declined).
 - The Pipeline is the live record.
 
