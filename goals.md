@@ -2,7 +2,7 @@
 
 *Pairs with `status.md`. The two must always agree: if one changes, update the other in the same session. The Friday retro checks both.*
 
-Last updated: 4 December 2026 (brought in line with the 26 November sales reset)  
+Last updated: 18 December 2026 (niche decided 14 December; January dates moved)  
 Agreed: 13 November 2026; metric changed at the sales reset, 26 November 2026  
 Re-review due: 15 January 2027 (ask whether the metric still holds; not weekly)
 
@@ -24,9 +24,9 @@ Make the consultancy the career. Paid work repeating (a second and third paid en
 
 ## Key driver
 
-**Until the niche decision (11 December 2026):** problem conversations held, each with a £ figure (team size, what one person costs, hours a week AI could take). Target 10 held by 9 December.
+**From 14 December (niche decided):** January calls booked with heads of content at sports publishers with 20+ content staff, then priced proposals sent. Outreach starts 5 January 2027; 5 calls booked by 15 January. Milestones are in `status.md`.
 
-**From 14 December:** January calls booked, then priced proposals sent. Milestones are in `status.md`.
+Before the decision the driver was problem conversations held, each with a £ figure: 7 held, none with a £ figure.
 
 ## Checkpoints
 
