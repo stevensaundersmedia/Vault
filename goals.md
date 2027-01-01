@@ -2,7 +2,7 @@
 
 *Pairs with `status.md`. The two must always agree: if one changes, update the other in the same session. The Friday retro checks both.*
 
-Last updated: 25 December 2026 (niche widened 21 December; 2027 revenue goal added)  
+Last updated: 1 January 2027 (offer changed 31 December; outreach dates updated)  
 Agreed: 13 November 2026; metric changed at the sales reset, 26 November 2026  
 Re-review due: 15 January 2027 (ask whether the metric still holds; not weekly)
 
@@ -25,7 +25,7 @@ Make the consultancy the career. Paid work repeating (a second and third paid en
 
 ## Key driver
 
-**From 14 December (niche decided):** January calls booked with heads of content at sports content businesses (publishers and production, no minimum team size), then priced proposals sent. Outreach starts 5 January 2027; 5 calls booked by 15 January. Milestones are in `status.md`.
+**From 14 December (niche decided):** January calls booked with heads of content at sports content businesses (publishers and production, no minimum team size), then priced proposals sent. Outreach to buyers starts 6 January 2027, after a test with 3 friendly contacts on 5 January; 5 calls booked by 15 January. Milestones are in `status.md`.
 
 Before the decision the driver was problem conversations held, each with a £ figure: 7 held, none with a £ figure.
 
